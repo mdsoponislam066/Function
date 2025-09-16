@@ -1,0 +1,19 @@
+/*  Md Sopon Islam
+  fun_type name (){}
+  */
+void main() {
+  tastFunction(7586);
+  tastFunction(664);
+  tastFunction(64574);
+  tastFunction(7546);
+  tastFunction(4658);
+  tastFunction(67);
+}
+
+tastFunction(int a) {
+  if (a % 2 == 0) {
+    print("even");
+  } else {
+    print("odd");
+  }
+}
